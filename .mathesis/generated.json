@@ -21,9 +21,9 @@
   "sha256": {
     "CHANGELOG.md": "151bd55c3155cf9ab69f9fb71cb7f07440a4c12a52480bfcc017eb33e80c1411",
     "CITATION.cff": "9b7c86f77a20c47e02452321ee7569211632c11b3b248d394ff22a37c36fda3f",
-    "CONTRIBUTING.md": "fafd66e63160b2a88f433af56d2af2b0f7bf6ed2fd417d46b54446ce07c627ff",
+    "CONTRIBUTING.md": "8ed3b77e4a766e844a7ee8fbcacf28b433ac5de67ea525d2d39fd0c434b31476",
     "LICENSES/CC-BY-4.0.txt": "58230517b7895aa219ff46a6ed63e67057a1582fb9ea054b16728a8c13525650",
-    "README.md": "5ca4f36274dd0c1fa6b12b8f8adb1c3361d40d6813f3a46909638d3e0004547d",
+    "README.md": "f016a990269a58f484c36b86d6308dbecf17c49adff1df76c06b8d1aa5592472",
     "formalization/nodes.json": "e53b491a5b47e56ad9f77588935273f2bed022a99056fb1c8bbba307bc1a060b",
     "manuscript/tsi-note-v2/LICENSE.txt": "1915715db40d3ec5d4722bbb8c4da00cb89b161e2fe3eb67b9bf2e92bac23830",
     "manuscript/tsi-note-v2/README.md": "f8881e854de61363048d02ff0bd35ab924836bd8343b08cfedee7845114abd6b",
@@ -36,5 +36,5 @@
     "paper.pdf": "a318c61b97ed81446ea4f956c2e3555bbee6014982457c917f42a63a208b0269",
     "source.archive": "41b275d9a27b33ce440f2f120de3e8cce7bed4f4434deecb948923b534c073e8"
   },
-  "snapshot_identity": "3c2328a40fe971e5f81a3b618a6f0e9704be7a1460a45b740f7813f5e2c1cb3b"
+  "snapshot_identity": "a247d8cc95c6dadb2a7e665e9ee88264ab6683eff7bf0c14166a7859616410e5"
 }
